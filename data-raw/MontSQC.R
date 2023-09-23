@@ -18,12 +18,12 @@ Plasma2 = rbind(Plasma1, Plasma_cp)
 
 
 # table 14.1 p607
-# Plasma3 = 
+## Plasma3 = 
 
 
 
 
-Table 13.24 = 8.10 in Mont_DAE book.
+# Table 13.24 = 8.10 in Mont_DAE book.
 
 Tab13E4a = Std8Runs |>
     mutate(D=A*B*C,
