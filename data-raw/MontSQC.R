@@ -11,7 +11,7 @@ Plasma1 = Std16Runs |>
 # used pseudo error term in ANOVA
 
 
-Plasma_cp = data.frame(Gap=0, Pressure=0, C2F6Flow=0, Power=0,
+Plasma_cp=data.frame(Gap=0, Pressure=0, C2F6Flow=0, Power=0,
       EtchRate = c(706, 764, 780, 761)
 
 Plasma2 = rbind(Plasma1, Plasma_cp)
