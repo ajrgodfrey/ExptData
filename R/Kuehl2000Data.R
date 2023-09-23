@@ -9,8 +9,8 @@
 #'
 #' @rdname Kuehl2000
 #' @name Kuehl2000
-#' @format 
-#'     All data is stored as a data frame. N.B. Original filenames included minus signs which have been converted to underscores. In order ot remove confusion with data from other texts, all data names start with Kuehl_, e.g. EX2-1.csv is now Kuehl_EX2_1  
+#' @format
+#'     All data is stored as a data frame. N.B. Original filenames included minus signs which have been converted to underscores. In order ot remove confusion with data from other texts, all data names start with Kuehl_, e.g. EX2-1.csv is now Kuehl_EX2_1
 #' @source Kuehl, R.O. (2000) \emph{Design of Experiments: Statistical Principles of Research Design and Analysis}, Second edition, Duxbury Press.
 #' @author contributed by A. Jonathan R. Godfrey
 NULL

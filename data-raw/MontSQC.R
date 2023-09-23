@@ -2,7 +2,7 @@
 
 #' "Orthogonal design for process optimisation and its application in plasma etching", \emph{Solid State Technology}, May 1987, p127-132.
 
-Table 13.15 p580
+#Table 13.15 p580
 
 Plasma1 = Std16Runs |>
     rename(Gap=A, Pressure=B, C2F6Flow=C, Power=D) |>

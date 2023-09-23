@@ -9,8 +9,8 @@
 #'
 #' @rdname BHH2_2005
 #' @name BHH2_2005
-#' @format 
-#'     All data is stored as a data frame. In order to remove confusion with data from other texts, all data names start with BHH2_, e.g. exe0202.csv is now BHH2_exe0202  
+#' @format
+#'     All data is stored as a data frame. In order to remove confusion with data from other texts, all data names start with BHH2_, e.g. exe0202.csv is now BHH2_exe0202
 #' @references Box, G.E.P., Hunter, J.S., and Hunter, W.G. (2005) \emph{Statistics for Experimenters: Design Innovation, and Discovery}, 2nd edition, Wiley, New Jersey.
 #' @author contributed by A. Jonathan R. Godfrey
 #' @seealso \link{HearingAids} \link{Wool}
@@ -23,7 +23,7 @@ NULL
 #'
 #' @rdname HearingAids
 #' @name HearingAids
-#' @format 
+#' @format
 #'     A data frame with 48 observations on the following 4 variables.
 #'  \describe{
 #'    \item{\code{Person}}{a factor with levels \code{1} to \code{8}}
@@ -36,8 +36,8 @@ NULL
 #' @usage HearingAids
 #' @examples
 #' library(nlme)
-#' HearingAids.lme = lme(sqrt(Mistakes)~ Loss*Unit, random= ~1|Person, data=HearingAids)
-#anova(HearingAids.lme)
+#' HearingAids.lme <- lme(sqrt(Mistakes) ~ Loss * Unit, random = ~ 1 | Person, data = HearingAids)
+# anova(HearingAids.lme)
 NULL
 
 #'
@@ -47,7 +47,7 @@ NULL
 #'
 #' @rdname Wool
 #' @name Wool
-#' @format 
+#' @format
 #'     A data frame with 27 observations on the following five variables.
 #'  \describe{
 #'    \item{\code{X}}{a numeric vector}

@@ -1,16 +1,16 @@
-### Data extracted from Dean & Vosse (1999) or Dean, Voss, and Draguljić (2017) 
+### Data extracted from Dean & Vosse (1999) or Dean, Voss, and Draguljić (2017)
 ##    referred to as DV99 or DVD17
 ##      BeefTender, HandWheel, NorthStar, SteelBarCutting, Trout
 
 #'
-#' Beef Tenderness Data 
+#' Beef Tenderness Data
 #'
-#' Data for the Beef Tenderness Experiment originally reported by Cochran and Cox (1957). The response variable is 
+#' Data for the Beef Tenderness Experiment originally reported by Cochran and Cox (1957). The response variable is
 #'
 #' @rdname BeefTender
 #' @name BeefTender
 #' @source  adapted from files found at \url{http://deanvossdraguljic.ietsandbox.net/DeanVossDraguljic/R-data.html}
-#' @references   Cochran, W.G. and Cox, G.M.  (1957) \emph{Experimental Designs}, Second edition, John Wiley & Sons, New York. 
+#' @references   Cochran, W.G. and Cox, G.M.  (1957) \emph{Experimental Designs}, Second edition, John Wiley & Sons, New York.
 #'
 #' Dean, A. and Voss, D. (1999). \emph{Design and Analysis of Experiments}. New York, Springer.
 #'
@@ -20,10 +20,10 @@
 NULL
 
 
-#' Hand Wheel Data 
+#' Hand Wheel Data
 #'
 #'
-#' An experiment for finding the design of a machine tool handwheel that would 
+#' An experiment for finding the design of a machine tool handwheel that would
 #' maximize the accuracy on the part of the operator in the setting of the machine tool handwheel. (Chapter 15, Table 15.48)
 #'
 #' @rdname HandWheel
@@ -53,17 +53,17 @@ NULL
 #'
 #' North Star Steel Iowa Data on manganese
 #'
-#'Table 7.22. 
+#' Table 7.22.
 #'
 #' @rdname NorthStar
 #' @name NorthStar
 #' @details
-#' The factors and their selected experimental levels were: 
-#' A: Temperature of the lab. (67.,72.,77.). 
-#' B: Cleanliness of entrance window seal (clean, one week’s use). 
-#' C: Placement of sample (sample edge tangential to edge of disk, sample completely covering disk, sample partially covering disk). 
-#' D: Wear of boron nitride disk (new, one month old). 
-#' E: Sharpness of counterelectrode tip (newly sharpened, one week’s wear). 
+#' The factors and their selected experimental levels were:
+#' A: Temperature of the lab. (67.,72.,77.).
+#' B: Cleanliness of entrance window seal (clean, one week’s use).
+#' C: Placement of sample (sample edge tangential to edge of disk, sample completely covering disk, sample partially covering disk).
+#' D: Wear of boron nitride disk (new, one month old).
+#' E: Sharpness of counterelectrode tip (newly sharpened, one week’s wear).
 #' @source  adapted from files found at \url{http://deanvossdraguljic.ietsandbox.net/DeanVossDraguljic/R-data.html}
 #' @references Dean, A. and Voss, D. (1999). \emph{Design and Analysis of Experiments}. New York, Springer.
 #'
@@ -75,9 +75,9 @@ NULL
 
 
 #'
-#' Steel Bar Cutting Data 
+#' Steel Bar Cutting Data
 #'
-#'Table 7.26 of Dean and Vosse (1999).
+#' Table 7.26 of Dean and Vosse (1999).
 #'
 #' @rdname SteelBarCutting
 #' @name SteelBarCutting
@@ -91,9 +91,9 @@ NULL
 
 
 #'
-#' Trout Data 
+#' Trout Data
 #'
-#'Table 3.13 Data for the Trout Experiment. The response variable is Hemoglobin (grams per 100 ml). 
+#' Table 3.13 Data for the Trout Experiment. The response variable is Hemoglobin (grams per 100 ml).
 #'
 #' @rdname Trout
 #' @name Trout
@@ -104,4 +104,3 @@ NULL
 #' @author Contributed by A. Jonathan R. Godfrey
 #' @usage Trout
 NULL
-
