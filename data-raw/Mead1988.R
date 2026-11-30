@@ -75,9 +75,9 @@ Lettuce_Potash <- Lettuce_Potash |>
 
 
 PainRelief <- PainRelief |> mutate(across(!Hours, as_factor))
+# usethis::use_data(PainRelief, overwrite = TRUE)
 
 Peppers <- Peppers |> mutate(Block = as_factor(Block), Year = as_factor(Year))
-# usethis::use_data(PainRelief, overwrite = TRUE)
 # usethis::use_data(Peppers, overwrite = TRUE)
 
 PigFeed <- PigFeed |>

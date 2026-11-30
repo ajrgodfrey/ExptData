@@ -96,14 +96,21 @@ Washing <- Std16Runs |>
   rename(FirstWash = A, Boiling = B, FinalWash = C, Solvent = D)
 # usethis::use_data(Washing, overwrite = TRUE)
 
+
+### Cake mix scenario is used in a wide range of places. Need ot watch that the response data is in fact the same, even if the five input variables are the same.
 # used a lot See R178 and below
 # https://doi.org/10.1080/08982110108918680
-# https://doi.org/10.1080/08982112.2016.1243248
-CakeMix <- read.csv("https://R-Resources.massey.ac.nz/data/BHH2005/prb1305.csv") |>
+CakeMix1 <- read.csv("https://R-Resources.massey.ac.nz/data/BHH2005/prb1305.csv") |>
   # data(BHH2_prb1305, package="ExptData") |>
   mutate(Recipe = as.factor(2 + 0.5 * (S + 1) + F + 2 * (E + 1))) |>
   mutate(Check = F * S * E * T * t) |>
   filter(Check != 0) |>
   select(-run, -Check) |>
   rename(Flour = F, Shortening = S, Egg = E)
-# usethis::use_data(CakeMix, overwrite = TRUE)
+# usethis::use_data(CakeMix1, overwrite = TRUE)
+
+# @BoxJones2001QQSplitPlot https://doi.org/10.1080/08982110108918632  and 
+# @KulahciMenon2017TrellisPlots  https://doi.org/10.1080/08982112.2016.1243248
+CakeMix2 = read.csv("https://R-Resources.massey.ac.nz/data/QualEngData/CakeMix.csv") |>
+  rename(Flour = F, Shortening = S, Egg = E)
+# usethis::use_data(CakeMix2, overwrite = TRUE)

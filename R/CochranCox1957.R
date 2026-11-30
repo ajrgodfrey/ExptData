@@ -12,7 +12,7 @@
 #' Table 4.1 on page 97 `agridat::cochran.crd` has potato scab infection with sulfur treatments;
 #' Table 4.7 on page 122 `agridat::cochran.latin` is a Latin square design in wheat;
 #' Table 6.3 on page 189 \link{CC57_Beans} and `agridat::cochran.factorial` is a factorial experiment for bean yield;
-#' Table 7.5 on page 300 `faraway::choccake` is a chocolate cake experiment with a split plot design;
+#' Table 7.5 on page 300 `faraway::choccake` is a chocolate cake experiment with a split plot design which is also found as `lme4::cake`;
 #' Table 11.1 p444 \link{BeefTender};
 #' Table 11.2 on page 448 `agridat::cochran.bib` is a multi-environment trial of corn in a  balanced incomplete block design;
 #' Table 11.1a on page 453 `AlgDesign::CCTable11.1a`;
